@@ -29,7 +29,12 @@ jobs:
       - name: Generate platform scaffolding
         working-directory: mobile
         run: |
-          flutter create --org com.wenyanjushi --project-name lightframe --platforms android .
+          flutter create --org com.wenyanjushi --project-name lightframe --platforms android --no-pub .
+
+      - name: Add storage permissions
+        working-directory: mobile/android/app/src/main
+        run: |
+          sed -i 's/<manifest xmlns:android="http:\/\/schemas.android.com\/apk\/res\/android">/<manifest xmlns:android="http:\/\/schemas.android.com\/apk\/res\/android">\n    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" \/>\n    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" \/>/' AndroidManifest.xml
 
       - name: Build APK
         working-directory: mobile

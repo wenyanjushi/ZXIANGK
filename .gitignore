@@ -43,3 +43,7 @@ Thumbs.db
 
 # Misc
 *.log
+
+# Mobile logos (trademark - not committed)
+mobile/assets/logos/*.png
+!mobile/assets/logos/.gitkeep
