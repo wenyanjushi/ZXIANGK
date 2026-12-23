@@ -1,0 +1,14 @@
+# 光影框 LightFrame 依赖
+# 安装：pip install -r requirements.txt
+pillow>=11.0
+piexif>=1.1.3
+PyQt6>=6.8
+PyQt6-Fluent-Widgets>=1.8
+pillow-heif>=1.8        # HEIC/HEIF 支持（iPhone 照片）；装不上可删掉本行，其余功能不受影响
+darkdetect>=0.8         # 主题"跟随系统"需要
+# 打包用（可选）：
+# pyinstaller>=6.0
+
+# 仅维护 assets/logos 素材时需要（tools/fetch_brand_logos.py 用 SVG 渲染），
+# 打包出来的 exe 不依赖它：
+# pymupdf>=1.24

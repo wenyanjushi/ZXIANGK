@@ -1,0 +1,29 @@
+name: lightframe
+description: 给照片加上带 EXIF 参数的精致边框
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image: ^4.2.0          # 图像处理（取色、渐变、滤镜）
+  exif: ^3.3.0          # EXIF 读取
+  path_provider: ^2.1.0 # 文件路径
+  file_picker: ^8.0.0   # 选图
+  image_picker: ^1.1.0  # 拍照/相册
+  photo_view: ^0.15.0   # 预览缩放
+  cached_network_image: ^3.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/fonts/
+    - assets/logos/
