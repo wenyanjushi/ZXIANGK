@@ -59,11 +59,37 @@ Nikon color.png    # 原色版（品牌主色）
 
 ## Android 版
 
+### 环境要求
+
+- Flutter SDK 3.27+
+- Android SDK (API 21+)
+- Java JDK 17+
+
+### 构建 APK
+
+```bash
+cd mobile
+bash setup.sh
+# 或手动：
+flutter create --org com.wenyanjushi --project-name lightframe --platforms android,ios .
+flutter pub get
+flutter build apk --release
+# 产物在 build/app/outputs/flutter-apk/app-release.apk
+```
+
+### 开发运行
+
 ```bash
 cd mobile
 flutter pub get
 flutter run
 ```
+
+### 添加品牌 Logo
+
+把你的品牌 Logo 放入 `mobile/assets/logos/`，命名规则同桌面版。
+
+> ⚠️ 本仓库不附带任何品牌商标 Logo。请自行获取并放入 `assets/logos/`，仅限个人作品展示使用。
 
 ## 渲染管线
 
