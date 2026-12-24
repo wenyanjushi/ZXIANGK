@@ -7,7 +7,7 @@
 | 平台 | 目录 | 技术栈 | 状态 |
 |------|------|--------|------|
 | Windows | `desktop/` | Python 3.13 + Pillow + PyQt6-Fluent-Widgets | ✅ 可用 |
-| Android | `mobile/` | Flutter (Dart) | 🔧 开发中 |
+| Android | `mobile/` | Flutter (Dart) | 🔧 **开发中** — 核心功能已完成，功能对齐 Windows 版中 |
 
 ## 功能
 
